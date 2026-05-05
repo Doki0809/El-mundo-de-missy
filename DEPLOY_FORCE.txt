@@ -1,0 +1,4 @@
+FORCE DEPLOYMENT - Token Priority + Table Names Fix
+Commit: a2d71bb (dealer_members -> usuarios)
+Commit: b2529ae (token priority fix)
+Deployed: $(date)

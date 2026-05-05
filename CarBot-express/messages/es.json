@@ -1,0 +1,184 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "solutions": "Soluciones",
+    "agents": "Agentes IA",
+    "industries": "Industrias",
+    "global": "Presencia Global",
+    "pricing": "Precios",
+    "contact": "Contacto",
+    "demo": "Solicitar Demo",
+    "university": "Universidad",
+    "login": "Admin"
+  },
+  "hero": {
+    "badge": "Plataforma #1 de IA para Dealers",
+    "headline": "Tus Autos Se",
+    "headlineHighlight": "Venden Solos",
+    "subtitle": "Inteligencia artificial, CRM, automatización y asistentes virtuales diseñados para transformar la operación comercial de tu concesionario. Más leads, más citas, más ventas.",
+    "cta1": "Solicitar Demo",
+    "cta2": "Ver Cómo Funciona",
+    "stats": {
+      "dealers": "Dealers Activos",
+      "leads": "Leads Procesados",
+      "conversion": "Más Conversión",
+      "countries": "Países"
+    }
+  },
+  "whatIs": {
+    "title": "¿Qué es CarBot?",
+    "subtitle": "El ecosistema de inteligencia artificial más avanzado para la industria automotriz",
+    "description": "CarBot es una plataforma integral que combina IA conversacional, CRM inteligente, automatización de procesos y analítica avanzada para que los dealers automotrices vendan más, respondan más rápido y operen con la eficiencia de una empresa tecnológica de clase mundial.",
+    "forWho": "Para dealers, concesionarios y grupos automotrices que quieren dejar de perder ventas.",
+    "feature1": {
+      "title": "Respuesta Inmediata 24/7",
+      "description": "Tus agentes IA responden a cada lead al instante, en cualquier idioma, a cualquier hora."
+    },
+    "feature2": {
+      "title": "CRM Inteligente",
+      "description": "Organiza leads, seguimientos, citas y ventas en un solo lugar con IA que prioriza lo importante."
+    },
+    "feature3": {
+      "title": "Automatización Total",
+      "description": "Desde la captación hasta el cierre, cada paso del embudo está automatizado y optimizado."
+    },
+    "feature4": {
+      "title": "Multicanal Integrado",
+      "description": "WhatsApp, web, redes sociales, email — todo en un solo dashboard con contexto completo."
+    }
+  },
+  "pains": {
+    "title": "El Problema Real",
+    "subtitle": "Estos son los dolores que están matando las ventas de tu concesionario",
+    "pain1": "Leads que llegan y nadie responde a tiempo",
+    "pain2": "Mensajes de WhatsApp sin seguimiento",
+    "pain3": "Equipos de ventas desorganizados",
+    "pain4": "Canales desconectados entre sí",
+    "pain5": "Cero trazabilidad del embudo comercial",
+    "pain6": "Procesos manuales que matan la eficiencia",
+    "pain7": "Baja conversión de leads a citas reales",
+    "pain8": "Sin datos para tomar decisiones",
+    "solutionTitle": "La Solución CarBot",
+    "solutionSubtitle": "Cada dolor tiene una respuesta automatizada, inteligente y medible"
+  },
+  "ecosystem": {
+    "title": "El Ecosistema CarBot",
+    "subtitle": "Todo lo que necesitas para dominar la operación comercial automotriz",
+    "modules": {
+      "ai": "Asistentes IA",
+      "crm": "CRM Inteligente",
+      "workflows": "Workflows",
+      "tracking": "Seguimiento",
+      "automation": "Automatizaciones",
+      "dashboard": "Dashboards",
+      "funnels": "Embudos",
+      "forms": "Formularios",
+      "inventory": "Inventario",
+      "appointments": "Citas",
+      "autoResponses": "Respuestas Automáticas",
+      "analytics": "Analítica",
+      "leads": "Gestión de Leads",
+      "multiUser": "Multiusuario",
+      "omnichannel": "Omnicanalidad",
+      "organization": "Organización Comercial"
+    }
+  },
+  "agents": {
+    "title": "Nuestros Agentes IA",
+    "subtitle": "Conoce a los agentes inteligentes que trabajan 24/7 para tu concesionario",
+    "role": "Rol",
+    "language": "Idioma",
+    "region": "Región",
+    "specialty": "Especialidad"
+  },
+  "global": {
+    "title": "Presencia Global",
+    "subtitle": "Operando e innovando en mercados internacionales",
+    "expanding": "En expansión",
+    "available": "Disponible",
+    "comingSoon": "Próximamente"
+  },
+  "showcase": {
+    "title": "El Software que Transforma Dealers",
+    "subtitle": "Descubre las pantallas reales del ecosistema CarBot",
+    "dashboard": "Dashboard Principal",
+    "chat": "Chat Inteligente",
+    "crm": "CRM Automotriz",
+    "analytics": "Analítica Avanzada",
+    "automation": "Automatizaciones"
+  },
+  "howItWorks": {
+    "title": "¿Cómo Funciona?",
+    "subtitle": "De la captación al cierre, todo automatizado",
+    "step1": { "title": "Captación", "description": "Los leads llegan por cualquier canal y son capturados automáticamente por tu agente IA." },
+    "step2": { "title": "Respuesta IA", "description": "El agente responde al instante, califica al lead y recopila la información clave." },
+    "step3": { "title": "Seguimiento", "description": "El sistema programa seguimientos automáticos y mantiene la conversación viva." },
+    "step4": { "title": "Organización", "description": "Cada lead se asigna, se etiqueta y se mueve por el embudo automáticamente." },
+    "step5": { "title": "Cita", "description": "El agente agenda citas confirmadas directamente en el calendario del dealer." },
+    "step6": { "title": "Cierre", "description": "El equipo de ventas recibe leads calientes, organizados y listos para cerrar." }
+  },
+  "pricing": {
+    "title": "Planes y Precios",
+    "subtitle": "Elige el plan que mejor se adapte a tu operación",
+    "monthly": "Mensual",
+    "annual": "Anual",
+    "annualSave": "Ahorra 20%",
+    "perMonth": "/mes",
+    "popular": "Más Popular",
+    "enterprise": "Empresarial",
+    "getStarted": "Empezar Ahora",
+    "contactSales": "Contactar Ventas",
+    "features": "Características incluidas"
+  },
+  "testimonials": {
+    "title": "Lo Que Dicen Nuestros Clientes",
+    "subtitle": "Historias reales de dealers que transformaron sus ventas"
+  },
+  "cta": {
+    "title": "¿Listo Para Transformar Tu Concesionario?",
+    "subtitle": "Únete a los dealers que ya venden más con inteligencia artificial",
+    "button": "Solicitar Demo Gratuita",
+    "whatsapp": "Hablar por WhatsApp"
+  },
+  "university": {
+    "badge": "Acceso Gratuito Incluido",
+    "headline": "La Universidad de",
+    "headlineHighlight": "CarBot",
+    "subtitle": "Te damos acceso gratis a cientos de videos donde aprenderás a vender, montar, probar, crear y dominar todo dentro de CarBot. Tu equipo se convierte en experto desde el día uno.",
+    "stats": {
+      "videos": { "value": "500+", "label": "Videos disponibles" },
+      "categories": { "value": "6", "label": "Categorías" },
+      "access": { "value": "24/7", "label": "Acceso ilimitado" }
+    },
+    "categories": {
+      "0": { "title": "Cómo Vender", "description": "Estrategias de ventas probadas, scripts de cierre y técnicas para convertir leads en clientes." },
+      "1": { "title": "Cómo Montar", "description": "Configuración paso a paso de toda la plataforma: CRM, agentes, automatizaciones y más." },
+      "2": { "title": "Cómo Crecer", "description": "Escala tu concesionario con campañas, seguimiento inteligente y optimización continua." },
+      "3": { "title": "Cómo Probar", "description": "Tests, métricas y diagnósticos para asegurar que todo funciona al máximo rendimiento." },
+      "4": { "title": "Cómo Crear", "description": "Crea flujos personalizados, respuestas automáticas y experiencias únicas para tus clientes." },
+      "5": { "title": "Certificaciones", "description": "Obtén certificaciones oficiales de CarBot y demuestra tu dominio de la plataforma." }
+    },
+    "cta": "Acceder a la Universidad Gratis",
+    "ctaSubtext": "Incluido sin costo con cualquier plan de CarBot"
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber sobre CarBot"
+  },
+  "footer": {
+    "description": "La plataforma de inteligencia artificial más avanzada para la industria automotriz. Transformamos la operación comercial de dealers en todo el mundo.",
+    "solutions": "Soluciones",
+    "company": "Empresa",
+    "legal": "Legal",
+    "about": "Sobre Nosotros",
+    "careers": "Carreras",
+    "blog": "Blog",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "cookies": "Cookies",
+    "rights": "Todos los derechos reservados."
+  },
+  "socialProof": {
+    "headline": "Más de 500 concesionarios ya confían en CarBot"
+  }
+}

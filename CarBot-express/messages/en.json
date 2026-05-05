@@ -1,0 +1,184 @@
+{
+  "nav": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "agents": "AI Agents",
+    "industries": "Industries",
+    "global": "Global Presence",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "demo": "Request Demo",
+    "university": "University",
+    "login": "Admin"
+  },
+  "hero": {
+    "badge": "#1 AI Platform for Dealers",
+    "headline": "Your Cars",
+    "headlineHighlight": "Sell Themselves",
+    "subtitle": "Artificial intelligence, CRM, automation and virtual assistants designed to transform your dealership's commercial operations. More leads, more appointments, more sales.",
+    "cta1": "Request Demo",
+    "cta2": "See How It Works",
+    "stats": {
+      "dealers": "Active Dealers",
+      "leads": "Leads Processed",
+      "conversion": "More Conversion",
+      "countries": "Countries"
+    }
+  },
+  "whatIs": {
+    "title": "What is CarBot?",
+    "subtitle": "The most advanced artificial intelligence ecosystem for the automotive industry",
+    "description": "CarBot is a comprehensive platform that combines conversational AI, intelligent CRM, process automation and advanced analytics so automotive dealers sell more, respond faster and operate with the efficiency of a world-class technology company.",
+    "forWho": "For dealers, dealerships and automotive groups that want to stop losing sales.",
+    "feature1": {
+      "title": "Instant Response 24/7",
+      "description": "Your AI agents respond to every lead instantly, in any language, at any hour."
+    },
+    "feature2": {
+      "title": "Intelligent CRM",
+      "description": "Organize leads, follow-ups, appointments and sales in one place with AI that prioritizes what matters."
+    },
+    "feature3": {
+      "title": "Total Automation",
+      "description": "From capture to close, every step of the funnel is automated and optimized."
+    },
+    "feature4": {
+      "title": "Integrated Multichannel",
+      "description": "WhatsApp, web, social media, email — all in one dashboard with full context."
+    }
+  },
+  "pains": {
+    "title": "The Real Problem",
+    "subtitle": "These are the pain points killing your dealership's sales",
+    "pain1": "Leads arrive and nobody responds on time",
+    "pain2": "WhatsApp messages without follow-up",
+    "pain3": "Disorganized sales teams",
+    "pain4": "Disconnected channels",
+    "pain5": "Zero commercial funnel traceability",
+    "pain6": "Manual processes killing efficiency",
+    "pain7": "Low lead-to-appointment conversion",
+    "pain8": "No data for decision making",
+    "solutionTitle": "The CarBot Solution",
+    "solutionSubtitle": "Every pain point has an automated, intelligent and measurable answer"
+  },
+  "ecosystem": {
+    "title": "The CarBot Ecosystem",
+    "subtitle": "Everything you need to dominate automotive commercial operations",
+    "modules": {
+      "ai": "AI Assistants",
+      "crm": "Intelligent CRM",
+      "workflows": "Workflows",
+      "tracking": "Follow-up",
+      "automation": "Automations",
+      "dashboard": "Dashboards",
+      "funnels": "Funnels",
+      "forms": "Forms",
+      "inventory": "Inventory",
+      "appointments": "Appointments",
+      "autoResponses": "Auto Responses",
+      "analytics": "Analytics",
+      "leads": "Lead Management",
+      "multiUser": "Multi-user",
+      "omnichannel": "Omnichannel",
+      "organization": "Commercial Organization"
+    }
+  },
+  "agents": {
+    "title": "Our AI Agents",
+    "subtitle": "Meet the intelligent agents that work 24/7 for your dealership",
+    "role": "Role",
+    "language": "Language",
+    "region": "Region",
+    "specialty": "Specialty"
+  },
+  "global": {
+    "title": "Global Presence",
+    "subtitle": "Operating and innovating in international markets",
+    "expanding": "Expanding",
+    "available": "Available",
+    "comingSoon": "Coming Soon"
+  },
+  "showcase": {
+    "title": "The Software That Transforms Dealers",
+    "subtitle": "Discover the real screens of the CarBot ecosystem",
+    "dashboard": "Main Dashboard",
+    "chat": "Intelligent Chat",
+    "crm": "Automotive CRM",
+    "analytics": "Advanced Analytics",
+    "automation": "Automations"
+  },
+  "howItWorks": {
+    "title": "How Does It Work?",
+    "subtitle": "From capture to close, fully automated",
+    "step1": { "title": "Capture", "description": "Leads arrive through any channel and are automatically captured by your AI agent." },
+    "step2": { "title": "AI Response", "description": "The agent responds instantly, qualifies the lead and collects key information." },
+    "step3": { "title": "Follow-up", "description": "The system schedules automatic follow-ups and keeps the conversation alive." },
+    "step4": { "title": "Organization", "description": "Each lead is assigned, tagged and moved through the funnel automatically." },
+    "step5": { "title": "Appointment", "description": "The agent books confirmed appointments directly on the dealer's calendar." },
+    "step6": { "title": "Close", "description": "The sales team receives hot, organized leads ready to close." }
+  },
+  "pricing": {
+    "title": "Plans & Pricing",
+    "subtitle": "Choose the plan that best fits your operation",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "annualSave": "Save 20%",
+    "perMonth": "/month",
+    "popular": "Most Popular",
+    "enterprise": "Enterprise",
+    "getStarted": "Get Started",
+    "contactSales": "Contact Sales",
+    "features": "Included features"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Real stories from dealers who transformed their sales"
+  },
+  "cta": {
+    "title": "Ready to Transform Your Dealership?",
+    "subtitle": "Join the dealers already selling more with artificial intelligence",
+    "button": "Request Free Demo",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "university": {
+    "badge": "Free Access Included",
+    "headline": "The CarBot",
+    "headlineHighlight": "University",
+    "subtitle": "Get free access to hundreds of videos where you'll learn to sell, set up, test, create, and master everything inside CarBot. Your team becomes expert from day one.",
+    "stats": {
+      "videos": { "value": "500+", "label": "Videos available" },
+      "categories": { "value": "6", "label": "Categories" },
+      "access": { "value": "24/7", "label": "Unlimited access" }
+    },
+    "categories": {
+      "0": { "title": "How to Sell", "description": "Proven sales strategies, closing scripts, and techniques to convert leads into customers." },
+      "1": { "title": "How to Set Up", "description": "Step-by-step setup of the entire platform: CRM, agents, automations, and more." },
+      "2": { "title": "How to Grow", "description": "Scale your dealership with campaigns, smart follow-ups, and continuous optimization." },
+      "3": { "title": "How to Test", "description": "Tests, metrics, and diagnostics to ensure everything runs at peak performance." },
+      "4": { "title": "How to Create", "description": "Build custom flows, automatic responses, and unique experiences for your customers." },
+      "5": { "title": "Certifications", "description": "Earn official CarBot certifications and prove your platform mastery." }
+    },
+    "cta": "Access the University for Free",
+    "ctaSubtext": "Included at no cost with any CarBot plan"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about CarBot"
+  },
+  "footer": {
+    "description": "The most advanced artificial intelligence platform for the automotive industry. We transform dealer commercial operations worldwide.",
+    "solutions": "Solutions",
+    "company": "Company",
+    "legal": "Legal",
+    "about": "About Us",
+    "careers": "Careers",
+    "blog": "Blog",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies",
+    "rights": "All rights reserved."
+  },
+  "socialProof": {
+    "headline": "Trusted by 500+ dealerships worldwide"
+  }
+}

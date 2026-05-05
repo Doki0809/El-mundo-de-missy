@@ -1,0 +1,28 @@
+{
+  "name": "carbot-video-worker",
+  "version": "1.0.0",
+  "description": "CarBot video rendering worker — Remotion + ElevenLabs + Pixabay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "npx remotion bundle src/index.jsx --output bundle"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "axios": "^1.6.0",
+    "express": "^4.18.0",
+    "remotion": "^4.0.0",
+    "dotenv": "^16.0.0",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
